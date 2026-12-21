@@ -46,7 +46,7 @@ In Proc. MICCAI-PATCHMI Patch-based Techniques in Medical Imaging, LNCS 9993, pp
 
 Contributors
 ------------
-Adrian Dalca ([web](https://adalca.github.io/) | [email](mailto:adalca@mit.edu))  
+Adrian Dalca ([web](https://adalca.github.io/) | [email](mailto:adalca@mgh.harvard.edu))  
 Katie Bouman ([web](http://people.csail.mit.edu/klbouman) | [email](mailto:klbouman@csail.mit.edu))
 
-**Contact** Please let us know of any questions/suggestions by opening an [issue](https://github.com/adalca/patchlib/issues) or emailing us at {adalca,klbouman}@csail.mit.edu
+**Contact** For questions or suggestions, [open an issue](https://github.com/adalca/patchlib/issues) or email <adalca@mgh.harvard.edu> or <klbouman@csail.mit.edu>.
